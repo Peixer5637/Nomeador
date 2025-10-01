@@ -1,0 +1,6 @@
+nome = input("qual seu nome?")
+print("Boas-vinda prazer em te conhecer",nome)
+dia = input("Você nasceu quando?")
+mes = input(dia + "/")
+ano = input(dia + "/" + mes + "/")
+print("você nasceu no dia", dia, "/",mes,"/",ano,".","certo?")
